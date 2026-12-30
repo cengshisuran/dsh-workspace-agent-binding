@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace agent binding",
+    "description": "Gives each workspace directory its own agent preset: a new session started in a bound directory switches to the preset listed for it, before the first turn. Edit the table right on the Plugins page: open the Configure control of this row, add or remove directories, pick a preset and save; the rows go to the bindings file (by default workspace-agents.json in the DSH profile directory) and apply to sessions created afterwards. Rows set in the plugin row config (bindings) are shown read-only. A preset you pick by hand in the mode button is kept. Turning the plugin off leaves every session on the default preset."
+  }
+}

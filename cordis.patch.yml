@@ -1,0 +1,13 @@
+- insert:
+    - id: suranxl-workspace-agent-binding
+      name: '@suranxl/workspace-agent-binding'
+      config:
+        # Only switch when the new session still runs the global default preset,
+        # so a preset you picked by hand in the mode button is never overridden.
+        onlyWhenDefault: true
+        # JSON file with the workspace -> agent preset table. Leave empty to use
+        # <DSH profile dir>/workspace-agents.json. Re-read for every new session,
+        # so editing the file (or saving in the Plugins page editor) is enough.
+        bindingsFile: ''
+        # Optional inline table; merged with bindingsFile. Shown read-only in the editor.
+        bindings: []
