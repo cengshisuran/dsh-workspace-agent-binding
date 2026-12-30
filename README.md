@@ -7,13 +7,13 @@
 ## 安装
 
 1. 把本仓库放到本机任意目录：`git clone https://github.com/cengshisuran/dsh-workspace-agent-binding.git`
-2. DSH → 插件 → 添加插件 → 本地目录，选中本目录（或让智能体执行 `plugin_manager install_bundle target=<本目录绝对路径>`）。
+2. DSH → 插件 → 添加插件 → 本地目录，选中本目录（或让智能体执行 `plugin_manager install_bundle target=`，后面跟本目录的绝对路径）。
 3. 刷新 DSH 页面：客户端模块是即时加载的，不刷新看不到编辑器。
 
 ## 绑定表
 
 默认位置是 DSH profile 目录下的 `workspace-agents.json`：
-`<DSH_PROFILE_DIR>/workspace-agents.json`（桌面版通常是 `C:/Users/<你>/.dsh/profiles/desktop/workspace-agents.json`）。
+`{DSH_PROFILE_DIR}/workspace-agents.json`（桌面版通常是 `C:/Users/{你的用户名}/.dsh/profiles/desktop/workspace-agents.json`）。
 也可以在插件行的 config 里用 `bindingsFile` 指到别处。
 
 两种写法，任选其一：
